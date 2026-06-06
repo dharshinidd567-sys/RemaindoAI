@@ -1,0 +1,17 @@
+export const COLORS = {
+  background: '#090B20',
+  surface: '#11152F',
+  primary: '#7C6FFF',
+  primaryLight: '#A89EFF',
+  accent: '#FF6B9D',
+  text: '#FFFFFF',
+  white: '#FFFFFF',
+  textSubtle: 'rgba(255,255,255,0.7)',
+  textMuted: 'rgba(255,255,255,0.35)',
+  border: 'rgba(255,255,255,0.08)',
+  inputBg: 'rgba(255,255,255,0.06)',
+  inputBorder: 'rgba(255,255,255,0.12)',
+  inputFocus: 'rgba(108,99,255,0.5)',
+  success: '#4ECDC4',
+  error: '#FF6B6B',
+};
